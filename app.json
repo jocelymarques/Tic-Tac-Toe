@@ -1,17 +1,18 @@
 {
   "expo": {
-    "name": "simpleList",
-    "slug": "simpleList",
+    "name": "Tic-Tac-Toe",
+    "slug": "Tic-Tac-Toe",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "simplelist",
+    "scheme": "Tic-Tac-Toe",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
       "supportsTablet": true
     },
     "android": {
+      "package": "com.jmdev.Tic-Tac-Toe",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -44,5 +45,8 @@
       "typedRoutes": true,
       "reactCompiler": true
     }
+  },
+  "react-native-google-mobile-ads": {
+    "android_app_id": "ca-app-pub-3940256099942544/6300978111"
   }
 }
